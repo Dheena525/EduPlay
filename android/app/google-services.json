@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "513540911785",
+    "project_id": "edu-game-2025",
+    "storage_bucket": "edu-game-2025.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:513540911785:android:7716025f79fc8e9e9bafb8",
+        "android_client_info": {
+          "package_name": "com.example.edu_game"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQHghtUFFxElHsan7U3HEfzrAW0JmjbOo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
